@@ -4,7 +4,7 @@
   "description": "Kit visual da INFOCO em Vue 3: cores e layout do FAQ, comportamento dos componentes do SICC e o Agente INFOCO.",
   "license": "UNLICENSED",
   "type": "module",
-  "repository": "github:nandovitor/infoco-ui",
+  "repository": "github:fernandoluiz-dev/infoco-ui",
   "exports": {
     ".": "./src/index.ts",
     "./estilo.css": "./src/estilo/estilo.css",
